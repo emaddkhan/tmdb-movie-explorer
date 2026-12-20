@@ -63,7 +63,7 @@ npm run lint      # ESLint
 
 **Emad Khan** — Software Engineering student & developer
 - GitHub: [@emaddkhan](https://github.com/emaddkhan)
-- LinkedIn: [emad-khan-38046329b](https://www.linkedin.com/in/emad-khan-38046329b/)
+- LinkedIn: [emaddkhan](https://www.linkedin.com/in/emaddkhan/)
 
 ---
 **Portfolio:** [emaddkhan.vercel.app](https://emaddkhan.vercel.app) — Emad Khan, Frontend & React Developer
